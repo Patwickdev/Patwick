@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=0cba7cee">
+  <link rel="stylesheet" href="styles.css?v=abdd992a">
 </head>
 <body>
   <div class="sky" aria-hidden="true"></div>
@@ -126,6 +126,36 @@
             <span class="tile__more">View details <span aria-hidden="true">→</span></span>
           </div>
         </button>
+
+        <button class="tile tile--rt" type="button" data-open="riptide" aria-haspopup="dialog">
+          <div class="tile__art tile__art--rt" aria-hidden="true"><span class="icon-float"><img class="rt-icon" src="assets/riptide-icon.png" alt="" width="150" height="150"></span></div>
+          <div class="tile__body">
+            <p class="project__meta">App · Windows · Almost done</p>
+            <h3>Riptide</h3>
+            <p>A torrent client for Windows that checks every download before you open it, and only shares files that come back clean.</p>
+            <span class="tile__more">View details <span aria-hidden="true">→</span></span>
+          </div>
+        </button>
+
+        <button class="tile tile--rr" type="button" data-open="rigrecon" aria-haspopup="dialog">
+          <div class="tile__art tile__art--rr" aria-hidden="true"><span class="icon-float"><img class="rr-icon" src="assets/rigrecon-icon.png" alt="" width="150" height="150"></span></div>
+          <div class="tile__body">
+            <p class="project__meta">App · Windows · In development</p>
+            <h3>Rig Recon</h3>
+            <p>A live hardware dashboard for Windows: temperatures, clocks, fans, drives and network on one page, with a built-in speed test.</p>
+            <span class="tile__more">View details <span aria-hidden="true">→</span></span>
+          </div>
+        </button>
+
+        <div class="tile tile--soon">
+          <div class="tile__art tile__art--soon" aria-hidden="true"><span class="icon-float"><svg class="soon-mark" viewBox="0 0 120 120"><defs><linearGradient id="soon-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b77bff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect class="soon-mark__box" x="6" y="6" width="108" height="108" rx="28"/><path class="soon-mark__plus" d="M60 38v44M38 60h44"/></svg></span></div>
+          <div class="tile__body">
+            <p class="project__meta">More on the way</p>
+            <h3>More coming soon</h3>
+            <p>New apps and projects are in the works. Check back soon.</p>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -231,6 +261,55 @@
       </ol>
     </dialog>
 
+    <dialog class="detail detail--rt" id="detail-riptide" aria-labelledby="rt-title">
+      <button class="detail__close" type="button" aria-label="Close">×</button>
+      <p class="project__meta">App · Windows · Almost done</p>
+      <h2 id="rt-title" class="detail__title">Riptide</h2>
+      <p class="detail__lede">A safety-first torrent client for Windows. Every finished download is checked before you open it, and it only shares files back once they pass the scan.</p>
+
+      <h4>Highlights</h4>
+      <div class="e6-feats">
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 16V8M8.5 11.5L12 8l3.5 3.5"/></svg><strong>Clean seeding</strong><p>Files are shared only after they pass the scan. A kill switch can stop sharing the moment a download finishes.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.2-3 7.7-7 9.5-4-1.8-7-5.3-7-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg><strong>Defender scan</strong><p>Finished files are scanned with Microsoft Defender, and threats are quarantined.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 10.5h5"/></svg><strong>VirusTotal</strong><p>Optional lookups across 70+ antivirus engines, using your own API key.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M12 11v4M12 18h.01"/></svg><strong>Exploit check</strong><p>Catches disguised files, subtitles with scripts, PDFs that run code, risky shortcuts and booby-trapped archives.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg><strong>Locked files</strong><p>Programs can't run and flagged files can't open until you unlock them. Every lock can be undone.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4a12 12 0 0 1 0 16M12 4a12 12 0 0 0 0 16"/><circle cx="12" cy="12" r="8"/></svg><strong>VPN only</strong><p>Bind it to your VPN and downloads stop the moment the VPN drops. Encrypted peer connections only.</p></div>
+      </div>
+
+      <h4>Progress</h4>
+      <ol class="pw-stages e6-stages">
+        <li class="is-done">In development</li>
+        <li class="is-now" aria-current="step">Final touches</li>
+        <li>Public release</li>
+      </ol>
+    </dialog>
+
+    <dialog class="detail detail--rr" id="detail-rigrecon" aria-labelledby="rr-title">
+      <button class="detail__close" type="button" aria-label="Close">×</button>
+      <p class="project__meta">App · Windows · In development</p>
+      <h2 id="rr-title" class="detail__title">Rig Recon</h2>
+      <p class="detail__lede">A live hardware dashboard for Windows. Temperatures, clocks, load, fans, power, memory, drives and network, all on one scrolling page and updated every second.</p>
+
+      <h4>Highlights</h4>
+      <div class="e6-feats">
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg><strong>Live sensors</strong><p>Temperatures, clocks, load, fans and power for the CPU and GPU, with history graphs and min/max.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M7 14.5h5M16.5 14.5h.01"/></svg><strong>Drive health</strong><p>Health, temperature, life left and total data written for every drive, plus live read and write speeds.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 9h5M8 12h3.5"/></svg><strong>Full specs</strong><p>Windows build, Secure Boot, TPM, BIOS, motherboard, RAM, GPUs and displays. Save it all as a text report.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h10M5 17h6"/></svg><strong>Busiest apps</strong><p>Every running app with its CPU, memory and disk use. Sort and filter the list.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 12l3.5-3.5"/></svg><strong>Speed test</strong><p>Download, upload, ping and jitter, tested right inside the app. The last five results are kept.</p></div>
+        <div class="e6-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 3.6 5.5 6.6 5.5 9.5a5.5 5.5 0 0 1-11 0c0-2.9 2.5-5.9 5.5-9.5z"/></svg><strong>Themes</strong><p>Six color themes, Fahrenheit or Celsius, always on top, and a choice of refresh speed.</p></div>
+      </div>
+
+      <h4>Progress</h4>
+      <ol class="pw-stages e6-stages">
+        <li class="is-now" aria-current="step">In development</li>
+        <li>Testing</li>
+        <li>Public release</li>
+      </ol>
+    </dialog>
+
+
     <section class="contact" id="contact">
       <h2 class="section-title"><span>Contact</span></h2>
       <p class="contact__lede">For job opportunities, collaborations or questions about my projects, send a message below and I'll reply by email.</p>
@@ -238,6 +317,7 @@
         <a class="social social--bsky" href="https://bsky.app/profile/patwick.dev" target="_blank" rel="me noopener noreferrer" aria-label="Bluesky: @patwick.dev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.6c2.5 1.9 5.2 5.7 6.8 7.7 1.6-2 4.3-5.8 6.8-7.7 1.8-1.3 4.7-2.4 4.7.9 0 .7-.4 5.5-.6 6.3-.8 2.8-3.6 3.5-6.1 3.1 4.4.7 5.5 3.2 3.1 5.7-4.6 4.7-6.6-1.2-7.1-2.7l-.1-.4-.1.4c-.5 1.5-2.5 7.4-7.1 2.7-2.4-2.5-1.3-5 3.1-5.7-2.5.4-5.3-.3-6.1-3.1C.9 10 .5 5.2.5 4.5c0-3.3 2.9-2.2 4.7-.9z"/></svg><span>@patwick.dev</span></a>
         <a class="social social--x" href="https://x.com/Patwickdev" target="_blank" rel="me noopener noreferrer" aria-label="X: @Patwickdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg><span>@Patwickdev</span></a>
         <a class="social social--gh" href="https://github.com/Patwickdev" target="_blank" rel="me noopener noreferrer" aria-label="GitHub: Patwickdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg><span>Patwickdev</span></a>
+        <a class="social social--jx" href="https://jinxxy.com/Pat_wick" target="_blank" rel="noopener noreferrer" aria-label="Jinxxy store: Pat_wick"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path class="jx-mark" d="M6.6 9.2l4.6 6.4M11.4 8.6l-5 7.4M12.4 9.2l4.6 6.4M17.6 7.4l-5.4 9"/></svg><span>Pat_wick</span></a>
       </nav>
       <form class="form" action="https://formspree.io/f/xyejpgyr" method="POST">
         <i class="form__spark" style="left:-5px;top:38%"></i><i class="form__spark form__spark--c" style="right:-4px;top:62%;animation-delay:-1.3s"></i><i class="form__spark" style="left:22%;bottom:-4px;animation-delay:-2.4s"></i>
@@ -316,7 +396,7 @@
   </script>
   <script>
     // Project detail dialogs
-    const dialogs = { pathwake: document.getElementById('detail-pathwake'), raw: document.getElementById('detail-raw'), e6: document.getElementById('detail-e6') };
+    const dialogs = { pathwake: document.getElementById('detail-pathwake'), raw: document.getElementById('detail-raw'), e6: document.getElementById('detail-e6'), riptide: document.getElementById('detail-riptide'), rigrecon: document.getElementById('detail-rigrecon') };
     dialogs.access = dialogs.raw; // old #access links still work
     function openDetail(key) {
       const d = dialogs[key]; if (!d || d.open) return;
