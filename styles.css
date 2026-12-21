@@ -752,3 +752,21 @@ main > .projects:first-child { padding-top: 90px; }
 @keyframes soon-march { to { stroke-dashoffset: -220; } }
 @media (max-width: 640px) { .soon-mark { width: 100px; height: 100px; } }
 @media (prefers-reduced-motion: reduce) { .soon-mark__box { animation: none; } }
+
+/* ---------- Intro: role, headline, summary and skills, resume style ---------- */
+.hero--intro { padding: 8px 0 8px; }
+.intro__role { margin: 0 0 14px; font-size: .8rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--cyan);
+  opacity: 0; animation: rise .9s cubic-bezier(.2, .7, .2, 1) forwards; }
+.hero--intro .hero__title { font-size: clamp(2rem, 4.2vw, 3.3rem); }
+.hero--intro .hero__lede { margin: 16px auto 28px; max-width: 720px; text-wrap: balance; font-size: 1.08rem; }
+.skills { display: grid; gap: 12px; width: fit-content; max-width: 100%; margin: 0 auto; padding: 18px 24px; text-align: left;
+  border: 1px solid rgba(183, 123, 255, .22); border-radius: 16px; background: rgba(20, 16, 34, .55);
+  opacity: 0; animation: rise .9s cubic-bezier(.2, .7, .2, 1) .45s forwards; }
+.skills__row { display: grid; grid-template-columns: 130px 1fr; align-items: center; gap: 16px; }
+.skills dt { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.skills dd { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.skills dd span { padding: 5px 12px; border-radius: 8px; font-size: .85rem; font-weight: 600; color: #e4d6ff;
+  background: rgba(183, 123, 255, .1); border: 1px solid rgba(183, 123, 255, .28); }
+.skills__row:nth-child(2) dd span { color: #c9f6f8; background: rgba(34, 211, 238, .08); border-color: rgba(34, 211, 238, .28); }
+@media (max-width: 560px) { .skills__row { grid-template-columns: 1fr; gap: 6px; } .skills { padding: 16px; } }
+@media (prefers-reduced-motion: reduce) { .skills, .intro__role { opacity: 1; animation: none; } }
